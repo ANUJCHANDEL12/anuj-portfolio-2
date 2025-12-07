@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>TaskPoint — Earn by Completing Tasks (Demo)</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+body { background: linear-gradient(180deg,#0f172a 0%, #071024 100%); color: #e6eef8; }
+.card { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.04); }
+.ad-placeholder { background: linear-gradient(90deg,#111827,#0b1220); border: 1px dashed rgba(255,255,255,0.06); color: #94a3b8; display:flex; align-items:center; justify-content:center; }
+.small { font-size: 12px; color: #98a8c7 }
+</style>
+</head>
+<body class="min-h-screen">
+<div class="max-w-6xl mx-auto p-6">
+<header class="flex items-center justify-between mb-6">
+<div>
+<h1 class="text-3xl font-bold">TaskPoint</h1>
+<p class="small">Complete simple tasks → earn points → redeem rewards</p>
+</div>
+<div class="flex items-center gap-3">
+<div id="user-area" class="flex items-center gap-3">
+<button id="btn-login" class="px-3 py-2 rounded bg-indigo-600">Login</button>
+<button id="btn-signup" class="px-3 py-2 rounded bg-emerald-500 text-black">Sign up</button>
+</div>
+<div id="profile-area" class="hidden items-center gap-3">
+<span id="display-username" class="font-medium"></span>
+<button id="btn-logout" class="px-3 py-2 rounded bg-white/5">Logout</button>
+</div>
+</div>
+</header>
+
+
+<main class="grid md:grid-cols-3 gap-6">
+
+
+<!-- LEFT: Tasks & Search -->
+<section class="md:col-span-2 space-y-4">
+<div class="card p-4 rounded-lg">
+<div class="flex items-center justify-between">
+<h2 class="text-xl font-semibold">Available Tasks</h2>
+<input id="search" placeholder="Search tasks..." class="px-3 py-2 rounded bg-white/5 outline-none" />
+</div>
+
+
+<div id="tasks-list" class="mt-4 space-y-3"></div>
+</div>
+
+
+<!-- Ad banner placeholder -->
+<div class="ad-placeholder h-24 rounded-lg card">AD BANNER (placeholder) — replace with AdSense or other ad code when live</div>
+
+
+<!-- Admin quick add (local only) -->
+<div class="card p-4 rounded-lg">
+<h3 class="font-semibold">Admin: Add Task (local demo)</h3>
+<div class="mt-2 grid grid-cols-1 md:grid-cols-3 gap-2">
+<input id="new-title" placeholder="Task title" class="px-3 py-2 rounded bg-white/5" />
+<input id="new-desc" placeholder="Short description" class="px-3 py-2 rounded bg-white/5" />
+<input id="new-points" type="number" placeholder="Points" class="px-3 py-2 rounded bg-white/5" />
+</div>
+<div class="mt-3">
+<button id="add-task" class="px-4 py-2 rounded bg-indigo-600">Add Task</button>
+<button id="reset-demo" class="ml-2 px-3 py-2 rounded bg-white/5">Reset Demo Data</button>
+</div>
+<p class="small mt-2">(Admin is just a local quick way to add tasks in this demo — in production move this to a secure admin panel)</p>
+</div>
+
+
+</section>
+
+
+<!-- RIGHT: Profile, Points, Leaderboard, Redeem -->
+<aside class="space-y-4">
+<div class="card p-4 rounded-lg">
+<h3 class="font-semibold">Your Wallet</h3>
+<p class="mt-2 small">Points convert to rewards. (Demo conversion: 100 points = ₹50)</p>
+<div class="mt-3">
+</html>
